@@ -4,6 +4,8 @@ Rôle : Les livreurs sont les facilitateurs entre le restaurant et le client, as
 
 Responsabilités :
 
-## Réception des Notifications : Les livreurs reçoivent des notifications instantanées lorsqu'une nouvelle commande est prête pour la livraison, permettant une réactivité immédiate.
+## Réception des Notifications
+ : Les livreurs reçoivent des notifications instantanées lorsqu'une nouvelle commande est prête pour la livraison, permettant une réactivité immédiate.
 
-## Confirmation de la Livraison : Une fois la livraison effectuée, les livreurs peuvent confirmer la finalisation de la commande, fermant ainsi le cycle et assurant une communication en temps réel avec le client.
+## Confirmation de la Livraison :
+ Une fois la livraison effectuée, les livreurs peuvent confirmer la finalisation de la commande, fermant ainsi le cycle et assurant une communication en temps réel avec le client.
