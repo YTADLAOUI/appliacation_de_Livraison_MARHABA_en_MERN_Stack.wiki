@@ -5,6 +5,8 @@ Rôle : Le gestionnaire de restaurant est responsable de la coordination des com
 
 Responsabilités :
 
-## Gestion du Menu : Le gestionnaire de restaurant peut ajouter, modifier ou supprimer des articles du menu, permettant une adaptation dynamique aux tendances et aux préférences du marché.
+## Gestion du Menu : 
+Le gestionnaire de restaurant peut ajouter, modifier ou supprimer des articles du menu, permettant une adaptation dynamique aux tendances et aux préférences du marché.
 
-## Gestion des Commandes : En temps réel, le gestionnaire peut visualiser les nouvelles commandes, les accepter ou les refuser en fonction de la capacité opérationnelle, et mettre à jour l'état pour une communication transparente.
+## Gestion des Commandes :
+ En temps réel, le gestionnaire peut visualiser les nouvelles commandes, les accepter ou les refuser en fonction de la capacité opérationnelle, et mettre à jour l'état pour une communication transparente.
